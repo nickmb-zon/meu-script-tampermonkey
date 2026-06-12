@@ -1,7 +1,7 @@
 // ==UserScript==
-// @name         TCAP Escalation Helper V2
-// @updateURL    https://github.com/nickmb-zon/meu-script-tampermonkey/raw/refs/heads/main/TCAP%20Escalation%20Helper%20V2.user.js
-// @downloadURL  https://github.com/nickmb-zon/meu-script-tampermonkey/raw/refs/heads/main/TCAP%20Escalation%20Helper%20V2.user.js
+// @name         TCAP Escalation Helper V3
+// @updateURL    https://github.com/nickmb-zon/meu-script-tampermonkey/raw/refs/heads/main/TCAP%20Escalation%20Helper%20V3.user.js
+// @downloadURL  https://github.com/nickmb-zon/meu-script-tampermonkey/raw/refs/heads/main/TCAP%20Escalation%20Helper%20V3.user.js
 // @grant        none
 // @namespace    central-flow.amazon.tcap
 // @version      0.11.1
