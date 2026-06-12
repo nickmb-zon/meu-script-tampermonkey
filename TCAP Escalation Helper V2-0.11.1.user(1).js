@@ -1,5 +1,8 @@
 // ==UserScript==
 // @name         TCAP Escalation Helper V2
+// @updateURL    https://raw.githubusercontent.com/nickmb-zon/meu-script-tampermonkey/refs/heads/main/TCAP%20Escalation%20Helper%20V2-0.11.1.user(1).js
+// @downloadURL  https://raw.githubusercontent.com/nickmb-zon/meu-script-tampermonkey/refs/heads/main/TCAP%20Escalation%20Helper%20V2-0.11.1.user(1).js
+// @grant        none
 // @namespace    central-flow.amazon.tcap
 // @version      0.11.1
 // @description  Aplica a matriz de decisão do SOP TCAP Escalation com coleta automática do RODEO via /ItemListCSV. Inspirado no prodeo.user.js.
