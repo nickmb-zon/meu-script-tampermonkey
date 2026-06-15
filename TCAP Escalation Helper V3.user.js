@@ -7,10 +7,6 @@
 // @version      0.11.1
 // @description  Aplica a matriz de decisão do SOP TCAP Escalation com coleta automática do RODEO via /ItemListCSV. Inspirado no prodeo.user.js.
 // @author       Central Flow BR
-// @updateURL     https://tamarin.aces.amazon.dev/scripts/tcap-escalation-helper/install.user.js
-// @downloadURL   https://tamarin.aces.amazon.dev/scripts/tcap-escalation-helper/install.user.js
-// @homepageURL  https://tamarin.harmony.a2z.com/script/tcap-escalation-helper
-// @supportURL   https://tamarin.harmony.a2z.com/script/tcap-escalation-helper
 // @match        https://rodeo-iad.amazon.com/*
 // @match        https://rodeo-dub.amazon.com/*
 // @match        https://rodeo-nrt.amazon.com/*
